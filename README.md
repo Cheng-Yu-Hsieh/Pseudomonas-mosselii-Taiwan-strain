@@ -1,0 +1,1 @@
+# Pseudomonas-mosselii-Taiwan-strain
